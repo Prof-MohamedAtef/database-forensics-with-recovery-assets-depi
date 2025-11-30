@@ -1,0 +1,11 @@
+2025-11-11 23:40:58 0 [Note] Reading of all Master_info entries succeeded
+2025-11-11 23:40:58 0 [Note] Added new Master_info '' to hash table
+2025-11-11 23:40:58 0 [Note] c:\xampp822\mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.32-MariaDB-log'  socket: ''  port: 3306  mariadb.org binary distribution
+2025-11-12  0:53:58 0 [ERROR] mysqld.exe: Error writing file 'C:\xampp822\mysql\data\aria_log_control' (Errcode: 9 "Bad file descriptor")
+2025-11-12  0:53:58 0 [ERROR] mysqld.exe: Aria engine: checkpoint failed
+2025-11-12  1:18:14 8 [Warning] Aborted connection 8 to db: 'unconnected' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-11-12  1:25:29 0 [ERROR] mysqld.exe: Error writing file 'C:\xampp822\mysql\data\aria_log_control' (Errcode: 9 "Bad file descriptor")
+2025-11-12  1:25:29 0 [ERROR] mysqld.exe: Aria engine: checkpoint failed
+2025-11-12  2:09:29 0 [ERROR] mysqld.exe: Error writing file 'C:\xampp822\mysql\data\aria_log_control' (Errcode: 9 "Bad file descriptor")
+2025-11-12  2:09:29 0 [ERROR] mysqld.exe: Aria engine: checkpoint failed

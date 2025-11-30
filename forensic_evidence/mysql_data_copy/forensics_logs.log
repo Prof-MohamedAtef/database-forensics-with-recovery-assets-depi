@@ -1,0 +1,289 @@
+c:\xampp822\mysql\bin\mysqld.exe, Version: 10.4.32-MariaDB-log (mariadb.org binary distribution). started with:
+TCP Port: 3306, Named Pipe: C:/xampp822/mysql/mysql.sock
+Time		    Id Command	Argument
+251111 23:41:35	     8 Connect	root@localhost as anonymous on 
+		     8 Query	select @@version_comment limit 1
+251111 23:41:41	     8 Query	SHOW DATABASES
+251111 23:41:46	     8 Query	SHOW VARIABLES LIKE 'log_bin'
+		     8 Query	SHOW VARIABLES LIKE 'general_log'
+		     8 Query	SHOW VARIABLES LIKE 'general_log_file'
+		     8 Query	SHOW VARIABLES LIKE 'log_error'
+251111 23:42:21	     9 Connect	pma@localhost as anonymous on 
+		    10 Connect	root@localhost as anonymous on 
+		    10 Query	SELECT @@version, @@version_comment
+		    10 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    10 Query	SET lc_messages = 'en_US'
+		     9 Query	SHOW TABLES FROM `phpmyadmin`
+		    10 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		     9 Query	SHOW TABLES FROM `phpmyadmin`
+		    10 Init DB	transportation_db
+		    10 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    10 Query	SHOW TABLES FROM `transportation_db`
+		    10 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    10 Query	SELECT CURRENT_USER()
+		    10 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		    10 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='EVENT'
+		    10 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		    10 Quit	
+		     9 Quit	
+251111 23:42:25	    11 Connect	pma@localhost as anonymous on 
+		    12 Connect	root@localhost as anonymous on 
+		    12 Query	SELECT @@version, @@version_comment
+		    12 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    12 Query	SET lc_messages = 'en_US'
+		    11 Query	SHOW TABLES FROM `phpmyadmin`
+		    12 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    11 Query	SHOW TABLES FROM `phpmyadmin`
+		    12 Query	SHOW TABLES FROM `transportation_db`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`areas`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`areas`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`cars`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`cars`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`cities`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`cities`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`drivers`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`drivers`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`failed_jobs`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`failed_jobs`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`locations`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`locations`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`migrations`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`migrations`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_access_tokens`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`oauth_access_tokens`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_auth_codes`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`oauth_auth_codes`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_clients`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`oauth_clients`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_personal_access_clients`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`oauth_personal_access_clients`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_refresh_tokens`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`oauth_refresh_tokens`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`packages`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`packages`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`passengers`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`passengers`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`password_reset_tokens`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`password_reset_tokens`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`payments`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`payments`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`personal_access_tokens`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`personal_access_tokens`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`promo_booked_trip`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`promo_booked_trip`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`promo_codes_tbl`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`promo_codes_tbl`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`reasons`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`reasons`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`seats`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`seats`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`seat_trip_status`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`seat_trip_status`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`subscriptions`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`subscriptions`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`trips`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`trips`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`trip_lines`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`trip_lines`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`trip_settings`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`trip_settings`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`users`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`users`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`vehicle_types`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`vehicle_types`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`_chair_position_tbl`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`_chair_position_tbl`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`_external_trip_details`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`_external_trip_details`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`_internal_trip_price`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`_internal_trip_price`
+		    12 Query	SHOW  COLUMNS FROM `transportation_db`.`_trip_reservation_tbl`
+		    12 Query	SHOW INDEXES FROM `transportation_db`.`_trip_reservation_tbl`
+		    12 Query	SHOW TABLES FROM `transportation_db`
+		    12 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    12 Query	SELECT CURRENT_USER()
+		    12 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		    12 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='EVENT'
+		    12 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		    12 Quit	
+		    11 Quit	
+251111 23:42:26	    13 Connect	pma@localhost as anonymous on 
+		    14 Connect	root@localhost as anonymous on 
+		    14 Query	SELECT @@version, @@version_comment
+		    14 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    14 Query	SET lc_messages = 'en_US'
+		    13 Query	SHOW TABLES FROM `phpmyadmin`
+		    14 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    13 Query	SHOW TABLES FROM `phpmyadmin`
+		    14 Quit	
+		    13 Quit	
+251111 23:42:28	    15 Connect	pma@localhost as anonymous on 
+		    16 Connect	root@localhost as anonymous on 
+		    16 Query	SELECT @@version, @@version_comment
+		    16 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    16 Query	SET lc_messages = 'en_US'
+		    15 Query	SHOW TABLES FROM `phpmyadmin`
+		    16 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    15 Query	SHOW TABLES FROM `phpmyadmin`
+		    16 Quit	
+		    15 Quit	
+251111 23:42:33	    17 Connect	pma@localhost as anonymous on 
+		    18 Connect	root@localhost as anonymous on 
+		    18 Query	SELECT @@version, @@version_comment
+		    18 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    18 Query	SET lc_messages = 'en_US'
+		    17 Query	SHOW TABLES FROM `phpmyadmin`
+		    18 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    17 Query	SHOW TABLES FROM `phpmyadmin`
+		    18 Quit	
+		    17 Quit	
+251111 23:42:35	    19 Connect	pma@localhost as anonymous on 
+		    20 Connect	root@localhost as anonymous on 
+		    20 Query	SELECT @@version, @@version_comment
+		    20 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    20 Query	SET lc_messages = 'en_US'
+		    19 Query	SHOW TABLES FROM `phpmyadmin`
+		    20 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    19 Query	SHOW TABLES FROM `phpmyadmin`
+		    20 Quit	
+		    19 Quit	
+251111 23:42:36	    21 Connect	pma@localhost as anonymous on 
+		    22 Connect	root@localhost as anonymous on 
+		    22 Query	SELECT @@version, @@version_comment
+		    22 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    22 Query	SET lc_messages = 'en_US'
+		    21 Query	SHOW TABLES FROM `phpmyadmin`
+		    22 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    21 Query	SHOW TABLES FROM `phpmyadmin`
+		    22 Quit	
+		    21 Quit	
+251111 23:42:37	    23 Connect	pma@localhost as anonymous on 
+		    24 Connect	root@localhost as anonymous on 
+		    24 Query	SELECT @@version, @@version_comment
+		    24 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    24 Query	SET lc_messages = 'en_US'
+		    23 Query	SHOW TABLES FROM `phpmyadmin`
+		    24 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    23 Query	SHOW TABLES FROM `phpmyadmin`
+		    24 Quit	
+		    23 Quit	
+251111 23:42:38	    25 Connect	pma@localhost as anonymous on 
+		    26 Connect	root@localhost as anonymous on 
+		    26 Query	SELECT @@version, @@version_comment
+		    26 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    26 Query	SET lc_messages = 'en_US'
+		    25 Query	SHOW TABLES FROM `phpmyadmin`
+		    26 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    25 Query	SHOW TABLES FROM `phpmyadmin`
+		    26 Quit	
+		    25 Quit	
+251111 23:42:42	    27 Connect	pma@localhost as anonymous on 
+		    28 Connect	root@localhost as anonymous on 
+		    28 Query	SELECT @@version, @@version_comment
+		    28 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    28 Query	SET lc_messages = 'en_US'
+		    27 Query	SHOW TABLES FROM `phpmyadmin`
+		    28 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    27 Query	SHOW TABLES FROM `phpmyadmin`
+		    28 Quit	
+		    27 Quit	
+251111 23:42:43	    29 Connect	pma@localhost as anonymous on 
+		    30 Connect	root@localhost as anonymous on 
+		    30 Query	SELECT @@version, @@version_comment
+		    30 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    30 Query	SET lc_messages = 'en_US'
+		    29 Query	SHOW TABLES FROM `phpmyadmin`
+		    30 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    29 Query	SHOW TABLES FROM `phpmyadmin`
+		    30 Quit	
+		    29 Quit	
+251111 23:42:47	    31 Connect	pma@localhost as anonymous on 
+		    32 Connect	root@localhost as anonymous on 
+		    32 Query	SELECT @@version, @@version_comment
+		    32 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    32 Query	SET lc_messages = 'en_US'
+		    31 Query	SHOW TABLES FROM `phpmyadmin`
+		    32 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    31 Query	SHOW TABLES FROM `phpmyadmin`
+		    32 Quit	
+		    31 Quit	
+251111 23:42:48	    33 Connect	pma@localhost as anonymous on 
+		    34 Connect	root@localhost as anonymous on 
+		    34 Query	SELECT @@version, @@version_comment
+		    34 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    34 Query	SET lc_messages = 'en_US'
+		    33 Query	SHOW TABLES FROM `phpmyadmin`
+		    34 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    33 Query	SHOW TABLES FROM `phpmyadmin`
+		    34 Quit	
+		    33 Quit	
+251111 23:42:50	    35 Connect	pma@localhost as anonymous on 
+		    36 Connect	root@localhost as anonymous on 
+		    36 Query	SELECT @@version, @@version_comment
+		    36 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    36 Query	SET lc_messages = 'en_US'
+		    35 Query	SHOW TABLES FROM `phpmyadmin`
+		    36 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    35 Query	SHOW TABLES FROM `phpmyadmin`
+		    36 Quit	
+		    35 Quit	
+251111 23:42:51	    37 Connect	pma@localhost as anonymous on 
+		    38 Connect	root@localhost as anonymous on 
+		    38 Query	SELECT @@version, @@version_comment
+		    38 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    38 Query	SET lc_messages = 'en_US'
+		    37 Query	SHOW TABLES FROM `phpmyadmin`
+		    38 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    37 Query	SHOW TABLES FROM `phpmyadmin`
+		    38 Quit	
+		    37 Quit	
+251111 23:42:52	    39 Connect	pma@localhost as anonymous on 
+		    40 Connect	root@localhost as anonymous on 
+		    40 Query	SELECT @@version, @@version_comment
+		    40 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    40 Query	SET lc_messages = 'en_US'
+		    39 Query	SHOW TABLES FROM `phpmyadmin`
+		    40 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    39 Query	SHOW TABLES FROM `phpmyadmin`
+		    40 Quit	
+		    39 Quit	
+251111 23:42:55	    41 Connect	pma@localhost as anonymous on 
+		    42 Connect	root@localhost as anonymous on 
+		    42 Query	SELECT @@version, @@version_comment
+		    42 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    42 Query	SET lc_messages = 'en_US'
+		    41 Query	SHOW TABLES FROM `phpmyadmin`
+		    42 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    41 Query	SHOW TABLES FROM `phpmyadmin`
+		    42 Query	SELECT CURRENT_USER()
+		    42 Init DB	transportation_db
+		    42 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    42 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    42 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    42 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    42 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    42 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    42 Query	SELECT DATABASE()
+		    42 Init DB	transportation_db
+		    42 Query	SET GLOBAL log_output = 'TABLE'
+251112  0:02:32	   186 Query	SHOW WARNINGS
+		   186 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		   186 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		   186 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		   186 Query	SELECT DATABASE()
+		   186 Init DB	mysql
+		   186 Query	SET GLOBAL general_log = 'ON'
+		   186 Query	SHOW WARNINGS
+		   186 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		   186 Query	SHOW  COLUMNS FROM `mysql`.`general_log`
+		   186 Query	SHOW INDEXES FROM `mysql`.`general_log`
+		   186 Query	SELECT TABLE_NAME FROM information_schema.VIEWS WHERE TABLE_SCHEMA = 'mysql' AND TABLE_NAME = 'general_log'
+		   186 Query	SELECT @@lower_case_table_names
+		   186 Query	SELECT *, `TABLE_SCHEMA`       AS `Db`, `TABLE_NAME`         AS `Name`, `TABLE_TYPE`         AS `TABLE_TYPE`, `ENGINE`             AS `Engine`, `ENGINE`             AS `Type`, `VERSION`            AS `Version`, `ROW_FORMAT`         AS `Row_format`, `TABLE_ROWS`         AS `Rows`, `AVG_ROW_LENGTH`     AS `Avg_row_length`, `DATA_LENGTH`        AS `Data_length`, `MAX_DATA_LENGTH`    AS `Max_data_length`, `INDEX_LENGTH`       AS `Index_length`, `DATA_FREE`          AS `Data_free`, `AUTO_INCREMENT`     AS `Auto_increment`, `CREATE_TIME`        AS `Create_time`, `UPDATE_TIME`        AS `Update_time`, `CHECK_TIME`         AS `Check_time`, `TABLE_COLLATION`    AS `Collation`, `CHECKSUM`           AS `Checksum`, `CREATE_OPTIONS`     AS `Create_options`, `TABLE_COMMENT`      AS `Comment` FROM `information_schema`.`TABLES` t WHERE `TABLE_SCHEMA`  IN ('mysql') AND t.`TABLE_NAME`  = 'general_log' ORDER BY Name ASC
+		   186 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		   186 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		   186 Quit	
+		   185 Quit	
+251112  0:04:43	     8 Query	SHOW VARIABLES LIKE 'general_log'
+251112  0:04:48	     8 Query	SHOW VARIABLES LIKE 'log_output'
+251112  0:04:55	     8 Query	SHOW VARIABLES LIKE 'general_log_file'

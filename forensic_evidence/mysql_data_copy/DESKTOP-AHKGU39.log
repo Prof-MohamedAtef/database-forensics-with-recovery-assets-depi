@@ -1,0 +1,255 @@
+c:\xampp822\mysql\bin\mysqld.exe, Version: 10.4.32-MariaDB (mariadb.org binary distribution). started with:
+TCP Port: 3306, Named Pipe: C:/xampp822/mysql/mysql.sock
+Time		    Id Command	Argument
+251111 23:37:53	    45 Connect	pma@localhost as anonymous on 
+		    46 Connect	root@localhost as anonymous on 
+		    46 Query	SELECT @@version, @@version_comment
+		    46 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    46 Query	SET lc_messages = 'en_US'
+		    45 Query	SHOW TABLES FROM `phpmyadmin`
+		    46 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    45 Query	SHOW TABLES FROM `phpmyadmin`
+		    46 Query	SHOW TABLES FROM `transportation_db`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`areas`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`areas`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`cars`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`cars`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`cities`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`cities`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`drivers`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`drivers`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`failed_jobs`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`failed_jobs`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`locations`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`locations`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`migrations`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`migrations`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_access_tokens`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`oauth_access_tokens`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_auth_codes`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`oauth_auth_codes`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_clients`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`oauth_clients`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_personal_access_clients`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`oauth_personal_access_clients`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_refresh_tokens`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`oauth_refresh_tokens`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`packages`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`packages`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`passengers`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`passengers`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`password_reset_tokens`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`password_reset_tokens`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`payments`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`payments`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`personal_access_tokens`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`personal_access_tokens`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`promo_booked_trip`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`promo_booked_trip`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`promo_codes_tbl`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`promo_codes_tbl`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`reasons`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`reasons`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`seats`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`seats`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`seat_trip_status`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`seat_trip_status`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`subscriptions`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`subscriptions`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`trips`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`trips`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`trip_lines`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`trip_lines`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`trip_settings`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`trip_settings`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`users`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`users`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`vehicle_types`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`vehicle_types`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`_chair_position_tbl`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`_chair_position_tbl`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`_external_trip_details`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`_external_trip_details`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`_internal_trip_price`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`_internal_trip_price`
+		    46 Query	SHOW  COLUMNS FROM `transportation_db`.`_trip_reservation_tbl`
+		    46 Query	SHOW INDEXES FROM `transportation_db`.`_trip_reservation_tbl`
+		    46 Query	SELECT CURRENT_USER()
+		    46 Query	SELECT (COUNT(DB_first_level) DIV 100) * 100 from (  SELECT distinct SUBSTRING_INDEX(SCHEMA_NAME,  '_', 1)  DB_first_level  FROM INFORMATION_SCHEMA.SCHEMATA  WHERE `SCHEMA_NAME` < 'transportation_db' ) t
+		    46 Query	SELECT `SCHEMA_NAME` FROM `INFORMATION_SCHEMA`.`SCHEMATA`, (SELECT DB_first_level FROM ( SELECT DISTINCT SUBSTRING_INDEX(SCHEMA_NAME, '_', 1) DB_first_level FROM INFORMATION_SCHEMA.SCHEMATA WHERE TRUE ) t ORDER BY DB_first_level ASC LIMIT 0, 100) t2 WHERE TRUE AND 1 = LOCATE(CONCAT(DB_first_level, '_'), CONCAT(SCHEMA_NAME, '_')) ORDER BY SCHEMA_NAME ASC
+		    46 Query	SELECT COUNT(*) FROM ( SELECT DISTINCT SUBSTRING_INDEX(SCHEMA_NAME, '_', 1) DB_first_level FROM INFORMATION_SCHEMA.SCHEMATA WHERE TRUE ) t
+		    46 Query	SELECT COUNT(*) FROM ( SELECT DISTINCT SUBSTRING_INDEX(SCHEMA_NAME, '_', 1) DB_first_level FROM INFORMATION_SCHEMA.SCHEMATA WHERE TRUE ) t
+		    46 Query	SHOW TABLES FROM `transportation_db`
+		    46 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    46 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		    46 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='EVENT'
+		    46 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		    46 Quit	
+		    45 Quit	
+		    47 Connect	pma@localhost as anonymous on 
+		    48 Connect	root@localhost as anonymous on 
+		    48 Query	SELECT @@version, @@version_comment
+		    48 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    48 Query	SET lc_messages = 'en_US'
+		    47 Query	SHOW TABLES FROM `phpmyadmin`
+		    48 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    47 Query	SHOW TABLES FROM `phpmyadmin`
+		    48 Init DB	transportation_db
+		    48 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    48 Query	SHOW TABLES FROM `transportation_db`
+		    48 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    48 Query	SELECT CURRENT_USER()
+		    48 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		    48 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='EVENT'
+		    48 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		    48 Quit	
+		    47 Quit	
+251111 23:37:56	    49 Connect	pma@localhost as anonymous on 
+		    50 Connect	root@localhost as anonymous on 
+		    50 Query	SELECT @@version, @@version_comment
+		    50 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    50 Query	SET lc_messages = 'en_US'
+		    49 Query	SHOW TABLES FROM `phpmyadmin`
+		    50 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    49 Query	SHOW TABLES FROM `phpmyadmin`
+		    50 Query	SHOW TABLES FROM `transportation_db`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`areas`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`areas`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`cars`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`cars`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`cities`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`cities`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`drivers`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`drivers`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`failed_jobs`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`failed_jobs`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`locations`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`locations`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`migrations`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`migrations`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_access_tokens`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`oauth_access_tokens`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_auth_codes`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`oauth_auth_codes`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_clients`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`oauth_clients`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_personal_access_clients`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`oauth_personal_access_clients`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`oauth_refresh_tokens`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`oauth_refresh_tokens`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`packages`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`packages`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`passengers`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`passengers`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`password_reset_tokens`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`password_reset_tokens`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`payments`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`payments`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`personal_access_tokens`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`personal_access_tokens`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`promo_booked_trip`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`promo_booked_trip`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`promo_codes_tbl`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`promo_codes_tbl`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`reasons`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`reasons`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`seats`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`seats`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`seat_trip_status`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`seat_trip_status`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`subscriptions`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`subscriptions`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`trips`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`trips`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`trip_lines`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`trip_lines`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`trip_settings`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`trip_settings`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`users`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`users`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`vehicle_types`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`vehicle_types`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`_chair_position_tbl`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`_chair_position_tbl`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`_external_trip_details`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`_external_trip_details`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`_internal_trip_price`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`_internal_trip_price`
+		    50 Query	SHOW  COLUMNS FROM `transportation_db`.`_trip_reservation_tbl`
+		    50 Query	SHOW INDEXES FROM `transportation_db`.`_trip_reservation_tbl`
+		    50 Query	SHOW TABLES FROM `transportation_db`
+		    50 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    50 Query	SELECT CURRENT_USER()
+		    50 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		    50 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='EVENT'
+		    50 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		    50 Quit	
+		    49 Quit	
+		    51 Connect	pma@localhost as anonymous on 
+		    52 Connect	root@localhost as anonymous on 
+		    52 Query	SELECT @@version, @@version_comment
+		    52 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    52 Query	SET lc_messages = 'en_US'
+		    51 Query	SHOW TABLES FROM `phpmyadmin`
+		    52 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    51 Query	SHOW TABLES FROM `phpmyadmin`
+		    52 Quit	
+		    51 Quit	
+251111 23:37:57	    53 Connect	pma@localhost as anonymous on 
+		    54 Connect	root@localhost as anonymous on 
+		    54 Query	SELECT @@version, @@version_comment
+		    54 Query	SET NAMES 'utf8mb4' COLLATE 'utf8mb4_general_ci'
+		    54 Query	SET lc_messages = 'en_US'
+		    53 Query	SHOW TABLES FROM `phpmyadmin`
+		    54 Query	SET collation_connection = 'utf8mb4_unicode_ci'
+		    53 Query	SHOW TABLES FROM `phpmyadmin`
+		    54 Query	SELECT CURRENT_USER()
+		    54 Init DB	transportation_db
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SELECT 1 FROM mysql.user LIMIT 1
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SELECT DATABASE()
+		    54 Init DB	transportation_db
+		    54 Query	SHOW VARIABLES LIKE 'log_bin'
+		    54 Query	SHOW WARNINGS
+		    54 Query	SELECT @@lower_case_table_names
+		    54 Query	SHOW  COLUMNS FROM `transportation_db`.
+		    54 Query	SHOW INDEXES FROM `transportation_db`.
+		    54 Query	SELECT @@have_profiling
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SELECT DATABASE()
+		    54 Init DB	transportation_db
+		    54 Query	SHOW VARIABLES LIKE 'general_log'
+		    54 Query	SHOW WARNINGS
+		    54 Query	SHOW  COLUMNS FROM `transportation_db`.
+		    54 Query	SHOW INDEXES FROM `transportation_db`.
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SELECT DATABASE()
+		    54 Init DB	transportation_db
+		    54 Query	SHOW VARIABLES LIKE 'general_log_file'
+		    54 Query	SHOW WARNINGS
+		    54 Query	SHOW  COLUMNS FROM `transportation_db`.
+		    54 Query	SHOW INDEXES FROM `transportation_db`.
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SELECT DATABASE()
+		    54 Init DB	transportation_db
+		    54 Query	SHOW VARIABLES LIKE 'log_error'
+		    54 Query	SHOW WARNINGS
+		    54 Query	SHOW  COLUMNS FROM `transportation_db`.
+		    54 Query	SHOW INDEXES FROM `transportation_db`.
+		    54 Query	SHOW SESSION VARIABLES LIKE 'FOREIGN_KEY_CHECKS'
+		    54 Query	SHOW TABLES FROM `transportation_db`
+		    54 Query	SELECT 1 FROM (SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`COLUMN_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`TABLE_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`SCHEMA_PRIVILEGES` UNION SELECT `GRANTEE`, `IS_GRANTABLE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES`) t WHERE `IS_GRANTABLE` = 'YES' AND '''root''@''localhost''' LIKE `GRANTEE` LIMIT 1
+		    54 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='EVENT'
+		    54 Query	SELECT `PRIVILEGE_TYPE` FROM `INFORMATION_SCHEMA`.`USER_PRIVILEGES` WHERE GRANTEE='''root''@''localhost''' AND PRIVILEGE_TYPE='TRIGGER'
+		    54 Quit	
+		    53 Quit	
